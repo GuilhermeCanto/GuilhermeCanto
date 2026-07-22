@@ -35,7 +35,7 @@ I enjoy turning complex systems into products that feel simple, intuitive, and f
 - Jitter
 
 ### AI & Automation
-- Cursor *(Official Ambassador)*
+- Cursor
 - Claude Code
 - Codex
 - Gemini / Google AI Studio
