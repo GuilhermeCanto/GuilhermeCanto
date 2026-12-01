@@ -63,11 +63,17 @@ My portfolio is an isometric 3D city inspired by the opening of the TV show Sili
 
 <img src="assets/h-about.webp" alt="About me" height="59">
 
+**BridgeSell** &nbsp;<sub>2025 – 2026</sub><br>
+Founder. Owned the product, the UX and the entire front-end of a SaaS for selling on four marketplaces, coordinating the frontend developers. AI and back-end were built by the rest of the team.
+
 **Apollo7** &nbsp;<sub>2020 – 2025</sub><br>
 Co-founded a digital studio and grew it to 50 clients in 6 countries. Led the studio's frontend developers across several client projects at once.
 
 **Pmweb** &nbsp;<sub>2018 – 2019</sub><br>
 Front-end and automated email flows for OTO CRM and LetsBook CRM, used by large retail and hospitality brands.
+
+**E-Marketing** &nbsp;<sub>2016 – 2018</sub><br>
+Designed and developed institutional and e-commerce websites for local businesses, from concept to launch.
 
 **Freelance** &nbsp;<sub>2013 – 2016</sub><br>
 Started building websites at 13, for clients in Brazil, the UK and France.
