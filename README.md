@@ -17,13 +17,13 @@ My portfolio is an isometric 3D city inspired by the opening of the TV show Sili
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://www.bridgesell.ai"><img src="assets/bridgesell.webp" alt="BridgeSell" width="100%"></a>
+<a href="https://www.bridgesell.ai"><img src="assets/bridgesell.webp?v=2" alt="BridgeSell" width="100%"></a>
 <p><b><a href="https://www.bridgesell.ai">BridgeSell</a></b> &nbsp;·&nbsp; <a href="https://demo.bridgesell.ai">demo</a></p>
 <p>Founder. One dashboard to sell on Mercado Livre, Amazon, Shopee and TikTok Shop, with four AI agents built into the work. I owned the product, the UX and the entire front-end, from the design system to the website. The AI and back-end were built by the rest of the team.</p>
 <sub>Next.js · React · TypeScript · Tailwind CSS · shadcn/ui · Three.js</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://www.papero.app"><img src="assets/papero.webp" alt="Papero" width="100%"></a>
+<a href="https://www.papero.app"><img src="assets/papero.webp?v=2" alt="Papero" width="100%"></a>
 <p><b><a href="https://www.papero.app">Papero</a></b> &nbsp;·&nbsp; <a href="https://github.com/GuilhermeCanto/papero">source</a></p>
 <p>Open-source (MIT) finance app for small businesses and founders. Local-first: it runs on your device with no sign-up, or on Postgres with auth, companies and members. MVP shipped in a weekend, and it's used day to day at BridgeSell, Apollo7 and other startups.</p>
 <sub>Next.js · TypeScript · Prisma · PostgreSQL · Better Auth · Stripe · Docker</sub>
@@ -31,13 +31,13 @@ My portfolio is an isometric 3D city inspired by the opening of the TV show Sili
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://northshoresurfbus.com"><img src="assets/surfbus.webp" alt="The Surf Bus" width="100%"></a>
+<a href="https://northshoresurfbus.com"><img src="assets/surfbus.webp?v=2" alt="The Surf Bus" width="100%"></a>
 <p><b><a href="https://northshoresurfbus.com">The Surf Bus</a></b></p>
 <p>Live translation for bus tours on O‘ahu's North Shore, an operation of 500+ tourists a week. The guide holds a button and talks, and every passenger gets text and audio in their own language on their own phone. No install, no account. I built the apps, the API and the real-time voice pipeline.</p>
 <sub>React · TypeScript · Fastify · PostgreSQL · Redis · Socket.IO · Deepgram · DeepL</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://www.librator.dev"><img src="assets/librator.webp" alt="Librator" width="100%"></a>
+<a href="https://www.librator.dev"><img src="assets/librator.webp?v=2" alt="Librator" width="100%"></a>
 <p><b><a href="https://www.librator.dev">Librator</a></b></p>
 <p>Co-founder. A desktop app for spec-driven development. An interview turns into a spec and a plan of 8 to 25 tasks, each task runs on the agent and model that fit it in its own git worktree, and you see the cost before any code runs. I built the Electron app, the design system, the brand and the website.</p>
 <sub>Electron · React · TypeScript · Tailwind CSS · SQLite</sub>
@@ -45,13 +45,13 @@ My portfolio is an isometric 3D city inspired by the opening of the TV show Sili
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://www.appsprinta.run/"><img src="assets/sprinta.webp" alt="Sprinta" width="100%"></a>
+<a href="https://www.appsprinta.run/"><img src="assets/sprinta.webp?v=2" alt="Sprinta" width="100%"></a>
 <p><b><a href="https://www.appsprinta.run/">Sprinta</a></b></p>
 <p>Running app for iOS and Android where every closed loop conquers territory on the city map. I redesigned every screen in liquid glass, from the map to rankings and groups, and designed and built the website.</p>
 <sub>React Native · Expo · TypeScript · Framer</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://www.guimartins.co"><img src="assets/guimartins.webp" alt="Gui Martins" width="100%"></a>
+<a href="https://www.guimartins.co"><img src="assets/guimartins.webp?v=2" alt="Gui Martins" width="100%"></a>
 <p><b><a href="https://www.guimartins.co">Gui Martins</a></b></p>
 <p>Portfolio for an art director, with a Three.js spiral gallery that turns as you scroll. I moved 69 projects from WordPress to Sanity, with unit and end-to-end tests, axe and Lighthouse CI on every change.</p>
 <sub>Astro · Sanity · Three.js · Vitest · Playwright</sub>
