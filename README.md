@@ -2,7 +2,7 @@
 
 ### Hey, I'm Gui.
 
-I design and build digital products, from the first sketch to production code. I've been building for the web since 2013, and these days that means product structure, UX, design systems, front-end, and how people work with AI agents. I'm also a Cursor Official Ambassador.
+I design and build digital products, from the first sketch to production code. I've been building for the web since 2013, and these days that means product structure, UX, design systems, front-end, and how people work with AI agents.
 
 My portfolio is an isometric 3D city where every building is a project. Yes, it's inspired by the opening of the TV show Silicon Valley. No, there's no middle-out compression. Go take a walk.
 
