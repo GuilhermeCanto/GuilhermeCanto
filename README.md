@@ -4,7 +4,7 @@
 
 I design and build digital products, from the first sketch to production code. I've been building for the web since 2013, and these days that means product structure, UX, design systems, front-end, and how people work with AI agents. I'm also a Cursor Official Ambassador.
 
-My portfolio is an isometric 3D city where every building is a project. Go take a walk.
+My portfolio is an isometric 3D city where every building is a project. Yes, it's the Silicon Valley opening. No, there's no middle-out compression. Go take a walk.
 
 **[canto.wtf](https://canto.wtf/en)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/guicantotc/) &nbsp;·&nbsp; [hello@canto.wtf](mailto:hello@canto.wtf)
 
